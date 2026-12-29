@@ -35,7 +35,7 @@ schemaFileNames.forEach(schemaFileName => {
 
 const outputCode = `
 import type { UpgradeSchema } from "./upgradeSchema.ts";
-export const schemas: UpgradeSchema[] = ${JSON.stringify(schemas)};
+export const schemas: UpgradeSchema[] = ${JSON.stringify(schemas, null, "\t")};
 /** The version of the latest schema. Blocks above this version will not be upgraded. All blocks will have their versions set to this when they are upgraded. */
 export const latestVersion = ${latestVersion};
 `;

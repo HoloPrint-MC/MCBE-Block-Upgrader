@@ -22,10 +22,13 @@ jobs:
         run: npm ci
       - name: Sync
         run: npm run sync
+      - name: Read schema tag
+        id: schema-ref
+        run: echo "tag=$(jq -r .SCHEMA_REPO_REF schemaConfig.json)" >> "$GITHUB_OUTPUT"
       - name: Create pull request if there are changes
         uses: peter-evans/create-pull-request@v8
         with:
           branch: update-schemas
-          commit-message: Update schemas
-          title: Update schemas
+          commit-message: "feat: Update schemas to ${{ steps.schema-ref.outputs.tag }}"
+          title: "feat: Update schemas to ${{ steps.schema-ref.outputs.tag }}"
           body: ""

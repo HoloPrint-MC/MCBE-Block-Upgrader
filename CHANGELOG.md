@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.2.0](https://github.com/HoloPrint-MC/MCBE-Block-Upgrader/compare/v1.1.0...v1.2.0) (2026-12-29)
+
+
+### Features
+
+* Update schemas to 5.5.0+bedrock-1.26.70 ([#3](https://github.com/HoloPrint-MC/MCBE-Block-Upgrader/issues/3)) ([2e95e8e](https://github.com/HoloPrint-MC/MCBE-Block-Upgrader/commit/2e95e8e3051b166eb2f7740caa1a37962025ce36))
+
+
+### Bug Fixes
+
+* Mark src/schemas.ts as a generated file ([7db172e](https://github.com/HoloPrint-MC/MCBE-Block-Upgrader/commit/7db172e986eb5f57de7efd6a741c103540353779))
+
 ## [1.1.0](https://github.com/HoloPrint-MC/MCBE-Block-Upgrader/compare/v1.0.0...v1.1.0) (2026-11-11)
 
 

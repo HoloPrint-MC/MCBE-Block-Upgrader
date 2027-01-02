@@ -1,4 +1,10 @@
 # MCBE-Block-Upgrader
+
+[![NPM](https://img.shields.io/npm/v/mcbe-block-upgrader)](https://www.npmjs.com/package/mcbe-block-upgrader)
+[![GitHub](https://img.shields.io/badge/GitHub-green?logo=github)](https://github.com/HoloPrint-MC/MCBE-Block-Upgrader)
+[![Docs](https://img.shields.io/badge/Docs-3178C6?logo=typescript&logoColor=white)](https://holoprint-mc.github.io/MCBE-Block-Upgrader)
+[![Changelog](https://img.shields.io/badge/Changelog-green?logo=gitbook&logoColor=white)](./CHANGELOG.md)
+
 Library to upgrade Minecraft Bedrock blocks to the latest version.
 
 Powered by the data from [opencollab-incubator/BedrockBlockUpgradeSchema](https://github.com/opencollab-incubator/BedrockBlockUpgradeSchema), formerly under the [pmmp organisation](https://github.com/pmmp).

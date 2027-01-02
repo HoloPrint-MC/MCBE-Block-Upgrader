@@ -9,6 +9,7 @@ permissions:
   issues: write
   id-token: write
   pull-requests: write
+  pages: write
 jobs:
   release-please:
     runs-on: ubuntu-latest
@@ -29,3 +30,14 @@ jobs:
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         if: ${{ steps.release.outputs.release_created }}
+      - name: Generate docs
+        if: ${{ steps.release.outputs.release_created }}
+        run: npm run docs
+      - name: Upload docs as artifact
+        if: ${{ steps.release.outputs.release_created }}
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - name: Publish docs to GitHub Pages
+        if: ${{ steps.release.outputs.release_created }}
+        uses: actions/deploy-pages@v5

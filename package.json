@@ -34,12 +34,14 @@
 		"dev": "tsc --watch",
 		"sync": "node sync.ts",
 		"emitSchemas": "node emitSchemas.ts",
-		"prepublishOnly": "npm run build"
+		"prepublishOnly": "npm run build",
+		"docs": "typedoc"
 	},
 	"devDependencies": {
 		"@octokit/rest": "^22.0.1",
 		"@types/node": "^26.6.12",
 		"jiti": "^2.7.0",
+		"typedoc-ts7": "^0.28.26",
 		"typescript": "^7.1.2"
 	}
 }
